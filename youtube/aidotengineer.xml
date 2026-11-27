@@ -4,8 +4,16 @@
   <id>https://feeds.enriquekesslerm.com/youtube/aidotengineer.xml</id>
   <link rel="self" href="https://feeds.enriquekesslerm.com/youtube/aidotengineer.xml"/>
   <link rel="alternate" href="https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA"/>
-  <updated>2026-11-20T08:00:03Z</updated>
+  <updated>2026-11-27T08:00:04Z</updated>
   <author><name>Quique Kessler</name></author>
+  <entry>
+    <title>AI Engineer — 1 new video (week 48, Nov 20–Nov 27)</title>
+    <id>tag:feeds.enriquekesslerm.com,2026:youtube:aidotengineer:2026-11-27</id>
+    <updated>2026-11-27T08:00:04Z</updated>
+    <published>2026-11-27T08:00:04Z</published>
+    <link rel="alternate" href="https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA/videos"/>
+    <content type="html">&lt;div style=&quot;padding:16px 0;&quot;&gt;&lt;div style=&quot;font-size:16px;font-weight:600;line-height:1.35;margin-bottom:3px;&quot;&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=GKSQYbELDzw&quot; style=&quot;text-decoration:none;&quot;&gt;What Runs Where? Local AI in Production — Ahmad Osman, Osmantic&lt;/a&gt;&lt;/div&gt;&lt;div style=&quot;color:#888;font-size:13px;margin-bottom:10px;&quot;&gt;Sat, Nov 21, 2026&lt;/div&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=GKSQYbELDzw&quot;&gt;&lt;img src=&quot;https://i.ytimg.com/vi/GKSQYbELDzw/mqdefault.jpg&quot; alt=&quot;&quot; width=&quot;320&quot; style=&quot;max-width:100%;height:auto;border-radius:8px;display:block;&quot;&gt;&lt;/a&gt;&lt;/div&gt;</content>
+  </entry>
   <entry>
     <title>AI Engineer — 20 new videos (week 47, Nov 13–Nov 20)</title>
     <id>tag:feeds.enriquekesslerm.com,2026:youtube:aidotengineer:2026-11-20</id>
